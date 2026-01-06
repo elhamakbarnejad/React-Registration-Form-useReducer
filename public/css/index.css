@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import url("../css/fonts.css");
+@import url("../css//fonts");
 @theme {
   --font-IRANSansX: "IRANSansX";
   --breakpoint-*: initial;
